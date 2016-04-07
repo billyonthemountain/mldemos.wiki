@@ -14,6 +14,7 @@
     5. Select one of the algorithm icons to open their respective option panels
     6. Click the Classify button to run the algorithm on the current data
 
+[See all this in video](http://mldemos.b4silio.com/mldemos.webm)
 
 ## Importing data
 Generating data in MLDemos is done in three different ways: by manually drawing samples, by projecting image data through PCA (via the PCAFaces plugin), or by loading external data.
